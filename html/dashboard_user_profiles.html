@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profiles | Nikkah Junction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <img src="logo.png" alt="Nikkah Junction Logo" class="logo">
+        <h1>NIKKAH JUNCTION</h1>
+        <p class="tagline">Laakhon Verified Rishtey Ab Aik Click Par!</p>
+    </div>
+
+    <nav class="dashboard-nav">
+        <h2>Dashboard</h2>
+        <ul>
+            <li><a href="dashboard_home.html">Home</a></li>
+            <li><a href="dashboard_user_profiles.html">User Profiles</a></li>
+            <li><a href="dashboard_matches.html">Matches</a></li>
+            <li><a href="dashboard_msgs.html">Messages</a></li>
+            <li><a href="dashboard_settings.html">Settings</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <header class="dashboard-header">
+        <h1>User Profiles</h1>
+        <p>Here you can view, manage, and filter user profiles.</p>
+    </header>
+
+    <section class="dashboard-section">
+        <h2>Search & Filters</h2>
+        <form class="form-container">
+            <div class="flex-container gap-2">
+                <div class="form-group">
+                    <input type="text" placeholder="Search by name or email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="gender">Gender:</label>
+                    <select id="gender">
+                        <option value="all">All</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age Range:</label>
+                    <div class="flex-container gap-1">
+                        <input type="number" id="age_min" placeholder="Min Age">
+                        <input type="number" id="age_max" placeholder="Max Age">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location:</label>
+                    <input type="text" id="location" placeholder="City, Country">
+                </div>
+            </div>
+            
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Apply Filters</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Registered Users</h2>
+        <table class="data-table">
+            <tr>
+                <th>Profile Picture</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Location</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+            <tr>
+                <td><img src="user1.jpg" alt="User 1" width="50"></td>
+                <td>Ahmed Khan</td>
+                <td>ahmed.khan@example.com</td>
+                <td>28</td>
+                <td>Male</td>
+                <td>Karachi, Pakistan</td>
+                <td>Active</td>
+                <td class="table-actions">
+                    <a href="#">View</a>
+                    <a href="#">Approve</a>
+                    <a href="#">Reject</a>
+                    <a href="#">Message</a>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="user2.jpg" alt="User 2" width="50"></td>
+                <td>Haram Ali</td>
+                <td>Haram.ali@example.com</td>
+                <td>25</td>
+                <td>Female</td>
+                <td>Lahore, Pakistan</td>
+                <td>Pending</td>
+                <td class="table-actions">
+                    <a href="#">View</a>
+                    <a href="#">Approve</a>
+                    <a href="#">Reject</a>
+                    <a href="#">Message</a>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="user3.jpg" alt="User 3" width="50"></td>
+                <td>Bilal Qureshi</td>
+                <td>bilal.qureshi@example.com</td>
+                <td>30</td>
+                <td>Male</td>
+                <td>Islamabad, Pakistan</td>
+                <td>Active</td>
+                <td class="table-actions">
+                    <a href="#">View</a>
+                    <a href="#">Approve</a>
+                    <a href="#">Reject</a>
+                    <a href="#">Message</a>
+                </td>
+            </tr>
+        </table>
+
+        <div class="pagination">
+            <button class="btn btn-small">Previous</button>
+            <span>Page 1 of 10</span>
+            <button class="btn btn-small">Next</button>
+        </div>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Profile Preview</h2>
+        <div class="profile-preview">
+            <h3>Ahmed Khan</h3>
+            <p><strong>Email:</strong> ahmed.khan@example.com</p>
+            <p><strong>Age:</strong> 28</p>
+            <p><strong>Gender:</strong> Male</p>
+            <p><strong>Location:</strong> Karachi, Pakistan</p>
+            <p><strong>About:</strong> Looking for a kind and understanding life partner.</p>
+            
+            <div class="profile-actions">
+                <button class="btn btn-accent">Approve</button>
+                <button class="btn">Reject</button>
+                <button class="btn btn-primary">Message</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h2>Laakhon Verified Rishtey <br> Ab Aik Click Par!</h2>
+        <img src="logo.png" alt="Nikkah Junction Logo" class="footer-logo">
+        <p>&copy; 2025 Nikkah Junction. All rights reserved.</p>
+    </footer>
+    <script type="text/javascript" src="dashboard_user_profiles.js" defer></script>
+</body>
+</html>

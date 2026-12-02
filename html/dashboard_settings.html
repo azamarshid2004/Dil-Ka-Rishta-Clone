@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | Nikkah Junction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <img src="logo.png" alt="Nikkah Junction Logo" class="logo">
+        <h1>NIKKAH JUNCTION</h1>
+        <p class="tagline">Connecting Hearts Through Faith</p>
+    </div>
+
+    <nav class="dashboard-nav">
+        <h2>Dashboard</h2>
+        <ul>
+            <li><a href="dashboard_home.html">Home</a></li>
+            <li><a href="dashboard_user_profiles.html">User Profiles</a></li>
+            <li><a href="dashboard_matches.html">Matches</a></li>
+            <li><a href="dashboard_msgs.html">Messages</a></li>
+            <li><a href="dashboard_settings.html">Settings</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="dashboard-header animate-fadeIn">
+        <h1>Settings</h1>
+        <hr>
+        <p>Manage your account settings.</p>
+    </div>
+
+    <section class="dashboard-section animate-slideIn">
+        <h2>Profile Management</h2>
+        <form class="form-container">
+            <div class="form-group">
+                <label for="firstname">First Name:</label>
+                <input type="text" id="firstname" name="firstname" placeholder="Enter First Name">
+            </div>
+
+            <div class="form-group">
+                <label for="lastname">Last Name:</label>
+                <input type="text" id="lastname" name="lastname" placeholder="Enter Last Name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter Email Address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter Phone Number">
+            </div>
+
+            <div class="form-group">
+                <label for="profile_picture">Profile Picture:</label>
+                <input type="file" id="profile_picture" name="profile_picture" accept="image/*">
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Changes</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Privacy & Security</h2>
+        <form class="form-container">
+            <div class="form-group">
+                <label for="new_password">New Password:</label>
+                <input type="password" id="new_password" name="new_password" placeholder="Enter New Password">
+            </div>
+
+            <div class="form-group">
+                <label for="confirm_password">Confirm New Password:</label>
+                <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm New Password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="visibility">Profile Visibility:</label>
+                <select id="visibility" name="visibility" required>
+                    <option value="">Select an option</option>
+                    <option value="public">Public</option>
+                    <option value="private">Private</option>
+                    <option value="matches_only">Matches Only</option>
+                </select>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Update Security Settings</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Notification Preferences</h2>
+        <form class="form-container">
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" name="email_notifications"> Receive Email Notifications
+                </label>
+            </div>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" name="sms_notifications"> Receive SMS Notifications
+                </label>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Preferences</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Account Management</h2>
+        <form class="form-container">
+            <div class="form-group">
+                <label>Deactivate Account (You can reactivate later):</label>
+                <div class="form-actions mt-1">
+                    <button type="submit" class="btn">Deactivate Account</button>
+                </div>
+            </div>
+
+            <div class="form-group mt-3">
+                <label>Delete Account (This action is permanent):</label>
+                <div class="form-actions mt-1">
+                    <button type="submit" class="btn" style="background-color: var(--error-color); color: white;">Delete Account</button>
+                </div>
+            </div>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <h2>Nikkah Junction</h2>
+        <p>Connecting Hearts Through Faith</p>
+        <img src="logo.png" alt="Nikkah Junction Logo" class="footer-logo">
+        <p>&copy; 2025 Nikkah Junction. All rights reserved.</p>
+    </footer>
+    <script type="text/javascript" src="dashboard_settings.js" defer></script>
+</body>
+</html>

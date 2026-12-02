@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikkah Junction - Profile Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <img src="logo.png" alt="Nikkah Junction Logo" class="logo">
+        <h1>Complete Your Profile</h1>
+        <p class="tagline">Tell us about yourself to find your perfect match</p>
+    </div>
+
+    <div class="form-container animate-fadeIn">
+        <form method="POST" class="animate-slideIn">
+            <h2 class="text-center">Upload or Capture Profile Picture</h2>
+            <div class="form-group">
+                <label for="profile-picture">Profile Picture:</label>
+                <input type="file" id="profile-picture" accept="image/*">
+            </div>
+
+            <hr>
+
+            <h2>Personal Details</h2>
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <label for="male"><input type="radio" name="gender" id="male" required> Male</label>
+                    <label for="female"><input type="radio" name="gender" id="female" required> Female</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="religion">Religion:</label>
+                <select id="religion" name="religion" required>
+                    <option value="">Select</option>
+                    <option value="Islam">Islam</option>
+                    <option value="Christianity">Christianity</option>
+                    <option value="Hinduism">Hinduism</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="caste">Caste:</label>
+                <input type="text" id="caste" name="caste" placeholder="Enter Caste" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mother-tongue">Mother Tongue:</label>
+                <input type="text" id="mother-tongue" name="mother_tongue" placeholder="Enter Mother Tongue" required>
+            </div>
+
+            <div class="form-group">
+                <label for="height">Height:</label>
+                <select id="height" name="height" required>
+                    <option value="">Select</option>
+                    <option value="4'6">4'6</option>
+                    <option value="4'7">4'7</option>
+                    <option value="4'8">4'8</option>
+                    <option value="4'9">4'9</option>
+                    <option value="4'10">4'10</option>
+                    <option value="4'11">4'11</option>
+                    <option value="5'0">5'0</option>
+                    <option value="5'1">5'1</option>
+                    <option value="5'2">5'2</option>
+                    <option value="5'3">5'3</option>
+                    <option value="5'4">5'4</option>
+                    <option value="5'5">5'5</option>
+                    <option value="5'6">5'6</option>
+                    <option value="5'7">5'7</option>
+                    <option value="5'8">5'8</option>
+                    <option value="5'9">5'9</option>
+                    <option value="5'10">5'10</option>
+                    <option value="5'11">5'11</option>
+                    <option value="6'0">6'0</option>
+                    <option value="6'1">6'1</option>
+                    <option value="6'2">6'2</option>
+                    <option value="6'3">6'3</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="weight">Weight (kg):</label>
+                <input type="number" id="weight" name="weight" placeholder="Enter Weight (kg)" required>
+            </div>
+
+            <div class="form-group">
+                <label for="country">Country:</label>
+                <select id="country" name="country" required>
+                    <option value="">Select</option>
+                    <option value="PAKISTAN">Pakistan</option>
+                    <option value="INDIA">India</option>
+                    <option value="USA">USA</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" placeholder="Enter Address" required></textarea>
+            </div>
+
+            <hr>
+
+            <h2>Education Employment</h2>
+            <div class="form-group">
+                <label for="education">Education:</label>
+                <select id="education" name="education" required>
+                    <option value="">Select</option>
+                    <option value="Matriculation">Matriculation</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Bachelors">Bachelors</option>
+                    <option value="Masters">Masters</option>
+                    <option value="Phd">PhD</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="employment">Employment Status:</label>
+                <select id="employment" name="employment" required>
+                    <option value="">Select</option>
+                    <option value="Employed">Employed</option>
+                    <option value="Unemployed">Unemployed</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="occupation">Occupation:</label>
+                <input type="text" id="occupation" name="occupation" placeholder="Enter Occupation" required>
+            </div>
+
+            <div class="form-group">
+                <label for="marital-status">Marital Status:</label>
+                <select id="marital-status" name="marital_status" required>
+                    <option value="">Select</option>
+                    <option value="Never Married">Never Married</option>
+                    <option value="Divorced">Divorced</option>
+                    <option value="Widowed">Widowed</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="diet">Dietary Habits:</label>
+                <select id="diet" name="diet" required>
+                    <option value="">Select</option>
+                    <option value="Vegetarian">Vegetarian</option>
+                    <option value="Non-Vegetarian">Non-Vegetarian</option>
+                    <option value="Eggetarian">Eggetarian</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="drinking">Drinking Habit:</label>
+                <select id="drinking" name="drinking" required>
+                    <option value="">Select</option>
+                    <option value="No">No</option>
+                    <option value="Occasionally">Occasionally</option>
+                    <option value="Yes">Yes</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="smoking">Smoking Habit:</label>
+                <select id="smoking" name="smoking" required>
+                    <option value="">Select</option>
+                    <option value="No">No</option>
+                    <option value="Occasionally">Occasionally</option>
+                    <option value="Yes">Yes</option>
+                </select>
+            </div>
+
+            <hr>
+
+            <h2>Family Details</h2>
+            <div class="form-group">
+                <label for="father-occupation">Father's Occupation:</label>
+                <input type="text" id="father-occupation" name="father_occupation" placeholder="Enter Father's Occupation">
+            </div>
+
+            <div class="form-group">
+                <label for="mother-occupation">Mother's Occupation:</label>
+                <input type="text" id="mother-occupation" name="mother_occupation" placeholder="Enter Mother's Occupation">
+            </div>
+
+            <div class="form-group">
+                <label for="siblings">Number of Siblings:</label>
+                <input type="number" id="siblings" name="siblings" placeholder="Number of Siblings">
+            </div>
+
+            <hr>
+
+            <h2>Partner Preferences</h2>
+            <div class="form-group">
+                <label>Preferred Age Range:</label>
+                <div class="flex-container gap-1">
+                    <input type="number" id="min-age" name="min_age" placeholder="Min Age" required>
+                    <span>to</span>
+                    <input type="number" id="max-age" name="max_age" placeholder="Max Age" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Preferred Height Range:</label>
+                <div class="flex-container gap-1">
+                    <select id="min-height" name="min_height" required>
+                        <option value="">Select Min Height</option>
+                        <option value="4'6">4'6</option>
+                        <option value="4'7">4'7</option>
+                        <option value="4'8">4'8</option>
+                        <option value="4'9">4'9</option>
+                        <option value="4'10">4'10</option>
+                        <option value="4'11">4'11</option>
+                        <option value="5'0">5'0</option>
+                        <option value="5'1">5'1</option>
+                        <option value="5'2">5'2</option>
+                        <option value="5'3">5'3</option>
+                        <option value="5'4">5'4</option>
+                        <option value="5'5">5'5</option>
+                        <option value="5'6">5'6</option>
+                        <option value="5'7">5'7</option>
+                        <option value="5'8">5'8</option>
+                        <option value="5'9">5'9</option>
+                        <option value="5'10">5'10</option>
+                        <option value="5'11">5'11</option>
+                        <option value="6'0">6'0</option>
+                        <option value="6'1">6'1</option>
+                        <option value="6'2">6'2</option>
+                        <option value="6'3">6'3</option>
+                    </select>
+                    <span>to</span>
+                    <select id="max-height" name="max_height" required>
+                        <option value="">Select Max Height</option>
+                        <option value="4'6">4'6</option>
+                        <option value="4'7">4'7</option>
+                        <option value="4'8">4'8</option>
+                        <option value="4'9">4'9</option>
+                        <option value="4'10">4'10</option>
+                        <option value="4'11">4'11</option>
+                        <option value="5'0">5'0</option>
+                        <option value="5'1">5'1</option>
+                        <option value="5'2">5'2</option>
+                        <option value="5'3">5'3</option>
+                        <option value="5'4">5'4</option>
+                        <option value="5'5">5'5</option>
+                        <option value="5'6">5'6</option>
+                        <option value="5'7">5'7</option>
+                        <option value="5'8">5'8</option>
+                        <option value="5'9">5'9</option>
+                        <option value="5'10">5'10</option>
+                        <option value="5'11">5'11</option>
+                        <option value="6'0">6'0</option>
+                        <option value="6'1">6'1</option>
+                        <option value="6'2">6'2</option>
+                        <option value="6'3">6'3</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="additional-prefs">Additional Preferences:</label>
+                <textarea id="additional-prefs" name="additional_preferences" placeholder="Enter Additional Preferences"></textarea>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-large">Complete Registration</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Nikkah Junction. All rights reserved.</p>
+    </div>
+    <script type="text/javascript" src="signup_details.js" defer></script>
+</body>
+</html>

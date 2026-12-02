@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages | Nikkah Junction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <img src="logo.png" alt="Nikkah Junction Logo" class="logo">
+        <h1>NIKKAH JUNCTION</h1>
+        <p class="tagline">Connecting Hearts Through Faith</p>
+    </div>
+
+    <nav class="dashboard-nav">
+        <h2>Dashboard</h2>
+        <ul>
+            <li><a href="dashboard_home.html">Home</a></li>
+            <li><a href="dashboard_user_profiles.html">User Profiles</a></li>
+            <li><a href="dashboard_matches.html">Matches</a></li>
+            <li><a href="dashboard_msgs.html">Messages</a></li>
+            <li><a href="dashboard_settings.html">Settings</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="dashboard-header animate-fadeIn">
+        <h1>Messages</h1>
+        <hr>
+        <p>Check and send messages to your matches.</p>
+    </div>
+
+    <section class="dashboard-section animate-slideIn">
+        <h2>Search Conversations</h2>
+        <form class="form-container">
+            <div class="flex-container gap-1">
+                <div class="form-group" style="flex: 1;">
+                    <input type="text" placeholder="Search by name or email">
+                </div>
+                <button type="submit" class="btn btn-primary">Search</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Inbox</h2>
+        <table class="data-table">
+            <tr>
+                <th>Profile</th>
+                <th>Name</th>
+                <th>Last Message</th>
+                <th>Time</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td><img src="user1.jpg" alt="User 1" width="50"></td>
+                <td>Sara Malik</td>
+                <td>Hey, how are you?</td>
+                <td>2 mins ago</td>
+                <td><b>Unread</b></td>
+                <td><a href="#" class="btn btn-small">Open Chat</a></td>
+            </tr>
+            <tr>
+                <td><img src="user2.jpg" alt="User 2" width="50"></td>
+                <td>Hassan Ali</td>
+                <td>Sounds great!</td>
+                <td>10 mins ago</td>
+                <td>Read</td>
+                <td><a href="#" class="btn btn-small">Open Chat</a></td>
+            </tr>
+            <tr>
+                <td><img src="user3.jpg" alt="User 3" width="50"></td>
+                <td>Fatima Noor</td>
+                <td>Let's meet soon!</td>
+                <td>1 hour ago</td>
+                <td>Read</td>
+                <td><a href="#" class="btn btn-small">Open Chat</a></td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Chat with Sara Malik</h2>
+        <div class="chat-container">
+            <div class="message message-sent">
+                <p><b>You:</b> Hi Sara, how's your day?</p>
+            </div>
+            <div class="message message-received">
+                <p><b>Sara:</b> Hey, how are you?</p>
+            </div>
+        </div>
+
+        <form class="message-form mt-2">
+            <textarea rows="3" placeholder="Type your message here..."></textarea>
+            <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <h2>Nikkah Junction</h2>
+        <p>Connecting Hearts Through Faith</p>
+        <img src="logo.png" alt="Nikkah Junction Logo" class="footer-logo">
+        <p>&copy; 2025 Nikkah Junction. All rights reserved.</p>
+    </footer>
+    <script type="text/javascript" src="dashboard_msgs.js" defer></script>
+</body>
+</html>

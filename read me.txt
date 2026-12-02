@@ -1,0 +1,13 @@
+The Contribution is
+As Ahmed Ali And Khushal Das are room mates and continuing their residence 
+in same hostel so We have Done All most everything together from front-end to back-end and database
+
+While our third partner Azam Come to our hostel after some time and has contribution in front end
+
+Link of Website: 121174ameiii.infinityfreeapp.com
+Sir it is saying:
+You have to wait for 72 hours as per the hosting provider
+
+As Per hosting provider:
+It can take up to 72 hours for new domains to be accessible everywhere!
+This is caused by DNS caching, which InfinityFree cannot control, but there are some workarounds you can try. Learn more.
